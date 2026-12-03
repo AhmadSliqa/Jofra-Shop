@@ -1,6 +1,5 @@
 # Jofra Shop
 
-متجر حقائب نسائية عربي بواجهة RTL، مبني باستخدام React/Vite وExpress.js.
 
 ## التشغيل
 
